@@ -42,9 +42,7 @@ FactionsFramework events work like any other event, but I'm going to show you ho
 
 `@EventHandler
 public void onEvent(FactionCreateEvent e) {
-
-	e.setCancelled(true);
-
+e.setCancelled(true);
 }`
 
 There are many Faction events. If you are using Eclipse IDE, type "Faction" and hit Ctrl + Spacebar to see a list of Faction related events. You can do a lot with these events so I'll leave that up to you to explore.
