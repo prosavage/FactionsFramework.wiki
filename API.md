@@ -15,6 +15,7 @@ So, the first step in working with the API is probably getting either an FPlayer
 There are numerous things you can do with an FPlayer object, but here are a few examples.
 
 `Player player = fplayer.asBukkitPlayer();`
+
 `if (fplayer.isOnline() && fplayer.isUsingAdminMode()) {
   // do stuff
 }`
@@ -24,17 +25,25 @@ There are numerous things you can do with an FPlayer object, but here are a few 
 Secondly, you're probably going to want to get yourself a Faction object to continue usage of the FactionsFramework API. Faction objects can once again be used to do a variety of things. There are multiple ways of getting these objects. So, here's how to do it:
 
 `Faction faction = fplayer.getFaction();`
+
 `Faction faction = Factions.getByName("Faction");`
+
 `Faction faction = Factions.getNone(Bukkit.getWorld("world"));`
+
 `Faction faction = Factions.getSafeZone(Bukkit.getWorld("world"));`
+
 `Faction faction = Factions.getWarZone(Bukkit.getWorld("world"));`
 
 Those are just a few ways to get a Faction object. You can do many things with these objects. Here are a few examples:
 
 `faction.addMember(fplayer);`
+
 `faction.getMembers();`
+
 `faction.getName();`
+
 `faction.getDescription();`
+
 `faction.getHome();`
 
 # Listening to Faction Events
