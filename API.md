@@ -8,13 +8,13 @@ Welcome to the FactionsFramework wiki! This wiki page will tell you all you need
 
 So, the first step in working with the API is probably getting either an FPlayer or a Faction, but in this section were working with FPlayers. So, the first step is to get the FPlayer. You can do this by ID or by a sender object, which if you are working with a command, is already supplied. You can of course just use a Player object, too. So, here's how to do it:
 
-`FPlayer fplayer = FPlayers.getBySender(sender);
-FPlayer fplayer2 = FPlayers.getBySender(player);`
+`FPlayer fplayer = FPlayers.getBySender(sender);`
+`FPlayer fplayer2 = FPlayers.getBySender(player);`
 
 There are numerous things you can do with an FPlayer object, but here are a few examples.
 
-`Player player = fplayer.asBukkitPlayer();
-if (fplayer.isOnline() && fplayer.isUsingAdminMode()) {
+`Player player = fplayer.asBukkitPlayer();`
+`if (fplayer.isOnline() && fplayer.isUsingAdminMode()) {
   // do stuff
 }`
 
@@ -22,19 +22,19 @@ if (fplayer.isOnline() && fplayer.isUsingAdminMode()) {
 
 Secondly, you're probably going to want to get yourself a Faction object to continue usage of the FactionsFramework API. Faction objects can once again be used to do a variety of things. There are multiple ways of getting these objects. So, here's how to do it:
 
-`Faction faction = fplayer.getFaction();
-Faction faction = Factions.getByName("Faction");
-Faction faction = Factions.getNone(Bukkit.getWorld("world"));
-Faction faction = Factions.getSafeZone(Bukkit.getWorld("world"));
-Faction faction = Factions.getWarZone(Bukkit.getWorld("world"));`
+`Faction faction = fplayer.getFaction();`
+`Faction faction = Factions.getByName("Faction");`
+`Faction faction = Factions.getNone(Bukkit.getWorld("world"));`
+`Faction faction = Factions.getSafeZone(Bukkit.getWorld("world"));`
+`Faction faction = Factions.getWarZone(Bukkit.getWorld("world"));`
 
 Those are just a few ways to get a Faction object. You can do many things with these objects. Here are a few examples:
 
-`faction.addMember(fplayer);
-faction.getMembers();
-faction.getName();
-faction.getDescription();
-faction.getHome();`
+`faction.addMember(fplayer);`
+`faction.getMembers();`
+`faction.getName();`
+`faction.getDescription();`
+`faction.getHome();`
 
 # Listening to Faction Events
 
