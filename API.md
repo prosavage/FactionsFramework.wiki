@@ -9,6 +9,7 @@ Welcome to the FactionsFramework wiki! This wiki page will tell you all you need
 So, the first step in working with the API is probably getting either an FPlayer or a Faction, but in this section were working with FPlayers. So, the first step is to get the FPlayer. You can do this by ID or by a sender object, which if you are working with a command, is already supplied. You can of course just use a Player object, too. So, here's how to do it:
 
 `FPlayer fplayer = FPlayers.getBySender(sender);`
+
 `FPlayer fplayer2 = FPlayers.getBySender(player);`
 
 There are numerous things you can do with an FPlayer object, but here are a few examples.
